@@ -1,0 +1,45 @@
+Berlin
+Hamburg
+München
+Köln
+Frankfurt am Main
+Stuttgart
+Düsseldorf
+Leipzig
+Dortmund
+Essen
+Bremen
+Dresden
+Hannover
+Nürnberg
+Duisburg
+Bochum
+Wuppertal
+Bielefeld
+Bonn
+Münster
+Karlsruhe
+Mannheim
+Augsburg
+Wiesbaden
+Gelsenkirchen
+Mönchengladbach
+Braunschweig
+Chemnitz
+Kiel
+Aachen
+Magdeburg
+Freiburg im Breisgau
+Krefeld
+Lübeck
+Oberhausen
+Erfurt
+Mainz
+Rostock
+Kassel
+Hagen
+Hamm
+Saarbrücken
+Potsdam
+Ludwigshafen am Rhein
+Oldenburg

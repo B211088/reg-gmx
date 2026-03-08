@@ -1,0 +1,13 @@
+{
+  "name": "gmx-premium-tool",
+  "version": "1.0.0",
+  "description": "GMX Premium auto-register via PayPal",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "http": "^0.0.1-security",
+    "playwright": "^1.40.0"
+  }
+}
